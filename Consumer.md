@@ -58,7 +58,7 @@ Handler's base class contains PauseConsumption and ReturnConsumption methods, wh
 
 ### Pipelines
 You can create Pipelines for logging, or exception handling for all handlers by implementing [IConsumerPipelineBehaviour](https://github.com/Rades98/Raduz.KafkaClient/blob/main/Raduz.KafkaClient.Contracts/Consumer/PipelineBehaviours/IConsumerPipelineBehaviour.cs). 
-
+<br> for example like this:
 ``` cs
 public class ExceptionHandlingPipeline : IConsumerPipelineBehaviour
 {
