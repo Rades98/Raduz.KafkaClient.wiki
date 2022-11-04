@@ -88,6 +88,7 @@ public class ExceptionHandlingPipeline : IConsumerPipelineBehaviour
 ### Exception handling
 For handling consumer exceptions (not handler's exceptions like db disconnection) you can use [IConsumerExceptionHandler](https://github.com/Rades98/Raduz.KafkaClient/blob/main/Raduz.KafkaClient.Contracts/Consumer/IConsumerExceptionHandler.cs), if there is no object implementing this interface created, consumer may end its consumption due to the some thrown and not handled error. 
 
+<br> This is place, where you can publish, or log somehow death letters of unconsumable data in topics for example.
 ``` cs
 internal class ExceptionHandler : IConsumerExceptionHandler
 {
