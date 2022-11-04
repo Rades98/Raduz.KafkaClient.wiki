@@ -49,9 +49,8 @@ public class YourRequest : KafkaConsumerHandler<{YOUR-AVRO-OBJECT}>
   
    public override async Task HandleAsync({YOUR-AVRO-OBJECT} record, CancellationToken ct)
    {
-      //await DO WORK
+      //await DO WORK f.e. store data to db or smth
    }
-
 }
 ```  
 
