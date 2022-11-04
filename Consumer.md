@@ -3,7 +3,7 @@
 Every handler must implement [KafkaConsumerHandler](https://github.com/Rades98/Raduz.KafkaClient/blob/main/Raduz.KafkaClient.Contracts/Consumer/Handler/KafkaConsumerHandler.cs) to be registered and used in [ConsumingService](https://github.com/Rades98/Raduz.KafkaClient/blob/main/Raduz.KafkaClient.Consumer/ConsumingService.cs). <br>Criteria to call specific handler from consuming service are: 
 + Topic name 
 + AVRO Schema
-<br>In other way TODO !KafkaConsumerNotImplementedException! will be thrown
+<br>In other way [NotImplementedHandlerException](https://github.com/Rades98/Raduz.KafkaClient/blob/main/Raduz.KafkaClient.Consumer/Exceptions/NotImplementedHandlerException.cs) will be thrown
 
 ## Configuration
 There is need to set up kafka client in appsettings.json or there should be built configuration obtaining theese data.<br>
