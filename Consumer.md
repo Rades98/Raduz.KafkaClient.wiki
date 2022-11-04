@@ -43,9 +43,15 @@ Creating handler is realy easy, cause only thing that you need is just to create
 ``` cs
 public class YourRequest : KafkaConsumerHandler<{YOUR-AVRO-OBJECT}>
 {
-  public YourRequest() : base("{TOPIC-NAME}")
-  {
-  }
+   public YourRequest() : base("{TOPIC-NAME}")
+   {
+   }
+  
+   public override async Task HandleAsync({YOUR-AVRO-OBJECT} record, CancellationToken ct)
+   {
+      //await DO WORK
+   }
+
 }
 ```  
 
